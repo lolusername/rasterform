@@ -2,7 +2,7 @@
 
 Rasterform turns an image into a form you can shape, turn in the light, and save as a still or a loop. You can work with photographs, graphics, or type. Your artwork stays on your device.
 
-[Open Rasterform](https://rasterform-atilio.web.app/) · [Open the sleeve study](https://rasterform-atilio.web.app/?study=mona-lisa)
+[Open Rasterform](https://rasterform-atilio.web.app/) · [Open the sleeve study](https://rasterform-atilio.web.app/?study=mona-lisa) · [Read the *Dumb Algorithm* zine](docs/dumb-algorithm.md)
 
 The featured piece starts with the gold folds of a sleeve in Leonardo da Vinci’s *Mona Lisa*. A soft edge isolates the fabric. Turn it in the light or try your own version. [Download the study image](public/studies/mona-lisa-sleeve.png)
 
